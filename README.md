@@ -4,6 +4,10 @@
 
 项目希望提供简单、轻量、低干扰的阅读辅助体验，减少复制单词、切换页面或打开其他词典带来的阅读中断。它不以替代专业词典或完整翻译工具为目标。
 
+## Demo
+
+![Web Hover Dictionary demo](assets/demo.gif)
+
 ## 主要功能
 
 - 在普通 HTTP/HTTPS 网页的可见正文中悬停约 200ms 查词。
@@ -50,6 +54,7 @@
 
 ```text
 manifest.json                 扩展清单
+assets/demo.gif               插件使用效果演示
 src/content.js                hover、分词、查询、tooltip 和朗读逻辑
 src/tooltip.css               Shadow DOM 内的 tooltip 样式
 dictionary/00.json..ff.json   ECDICT 哈希分片
@@ -67,8 +72,6 @@ ECDICT 的许可与 attribution 见 [ECDICT-LICENSE.txt](ECDICT-LICENSE.txt)。�
 
 如需从本地 `ecdict.csv` 重建分片，需要 Python 3.10+：
 
-需要 Python 3.10+：
-
 ```powershell
 python scripts/build_dictionary.py "<path-to-ECDICT>\ecdict.csv"
 ```
@@ -78,6 +81,12 @@ python scripts/build_dictionary.py "<path-to-ECDICT>\ecdict.csv"
 ```powershell
 node scripts/smoke_test.mjs
 ```
+
+## Acknowledgements
+
+本项目使用 [ECDICT](https://github.com/skywind3000/ECDICT) 提供的英语词典数据。感谢 ECDICT 项目及其贡献者开放并维护这些数据。
+
+ECDICT 数据按照其 MIT License 使用，本仓库已在 [ECDICT-LICENSE.txt](ECDICT-LICENSE.txt) 中单独保留原始许可证声明。ECDICT 是独立的第三方项目，其数据许可与 Web Hover Dictionary 自身的 MIT License 分别适用。
 
 ## License
 

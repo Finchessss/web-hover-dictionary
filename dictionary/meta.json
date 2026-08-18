@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "bucketCount": 256,
+  "entryLayout": [
+    "word",
+    "phonetic",
+    "translation",
+    "pos",
+    "exchange"
+  ],
+  "normalization": "NFKC + lowercase + curly-apostrophe folding + trim",
+  "hash": "FNV-1a 32-bit over UTF-8; low 8 bits",
+  "sourceFile": "ecdict.csv",
+  "sourceBytes": 65933428,
+  "sourceSha256": "1a6947e04785db63613a92e14903cdae7954f7e84860b10e68e5c7cbb3f9c3cf",
+  "recordCount": 770611,
+  "derivedPosCount": 194077,
+  "bucketRecords": {
+    "min": 2850,
+    "max": 3176
+  },
+  "bucketBytes": {
+    "min": 237958,
+    "max": 265754,
+    "total": 64347575
+  }
+}

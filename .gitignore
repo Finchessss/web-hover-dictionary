@@ -1,0 +1,25 @@
+# Original local workspace wrapper (the publishable extension is at repository root)
+/chrome-edge-chatgpt-v0-1-chatgpt-2/
+
+# Local dictionary source and build scratch files
+/ecdict.csv
+/work/
+ecdict-build-*/
+
+# Python / Node caches and local environments
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+venv/
+
+# Local configuration, logs, and editor files
+.env
+.env.*
+!.env.example
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

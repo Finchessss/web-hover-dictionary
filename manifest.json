@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "网页本地英汉词典",
+  "version": "0.3.0",
+  "description": "在网页正文中悬停英文单词，快速查看本地 ECDICT 释义并朗读单词。",
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": ["src/content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "dictionary/*.json",
+        "src/tooltip.css"
+      ],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ]
+    }
+  ]
+}

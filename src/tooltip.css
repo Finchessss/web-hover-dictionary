@@ -1,0 +1,156 @@
+:host {
+  all: initial;
+}
+
+.ecdict-tooltip {
+  position: fixed;
+  z-index: 2147483647;
+  display: none;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(380px, calc(100vw - 24px));
+  padding: 12px 14px;
+  color: #202123;
+  background: rgba(255, 255, 255, 0.98);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.16);
+  font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  letter-spacing: normal;
+  text-align: left;
+  white-space: normal;
+  pointer-events: auto;
+  backdrop-filter: blur(8px);
+}
+
+.ecdict-tooltip[data-visible="true"] {
+  display: block;
+}
+
+.ecdict-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  min-width: 150px;
+  margin-bottom: 6px;
+}
+
+.ecdict-word {
+  color: #111827;
+  font-size: 17px;
+  font-weight: 650;
+}
+
+.ecdict-phonetic {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.ecdict-speak-button {
+  display: inline-grid;
+  place-items: center;
+  align-self: center;
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  padding: 0;
+  color: #6b7280;
+  background: transparent;
+  border: 0;
+  border-radius: 5px;
+  font: inherit;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ecdict-speak-button:hover {
+  color: #374151;
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.ecdict-speak-button:focus-visible {
+  outline: 2px solid #818cf8;
+  outline-offset: 1px;
+}
+
+.ecdict-speak-button svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+  pointer-events: none;
+}
+
+.ecdict-pos-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 7px;
+}
+
+.ecdict-pos {
+  padding: 1px 5px;
+  color: #4f46e5;
+  background: #eef2ff;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.ecdict-meaning {
+  color: #303136;
+  overflow-wrap: anywhere;
+}
+
+.ecdict-meaning + .ecdict-meaning {
+  margin-top: 3px;
+}
+
+.ecdict-morphology {
+  margin-top: 8px;
+  padding-top: 7px;
+  color: #737780;
+  border-top: 1px solid rgba(0, 0, 0, 0.07);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+@media (prefers-color-scheme: dark) {
+  .ecdict-tooltip {
+    color: #ececf1;
+    background: rgba(35, 36, 41, 0.98);
+    border-color: rgba(255, 255, 255, 0.12);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.38);
+  }
+
+  .ecdict-word {
+    color: #f7f7f8;
+  }
+
+  .ecdict-phonetic,
+  .ecdict-morphology {
+    color: #a9adb7;
+  }
+
+  .ecdict-speak-button {
+    color: #a9adb7;
+  }
+
+  .ecdict-speak-button:hover {
+    color: #f3f4f6;
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  .ecdict-pos {
+    color: #c7d2fe;
+    background: #37365d;
+  }
+
+  .ecdict-meaning {
+    color: #e5e7eb;
+  }
+
+  .ecdict-morphology {
+    border-top-color: rgba(255, 255, 255, 0.1);
+  }
+}
